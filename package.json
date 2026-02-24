@@ -1,0 +1,20 @@
+{
+  "name": "newbab",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@babylonjs/core": "^7.20.1",
+    "typescript": "^5.5.4",
+    "vite": "^5.4.0"
+  },
+  "dependencies": {
+    "@babylonjs/havok": "^1.3.11",
+    "@babylonjs/loaders": "^7.54.3"
+  }
+}
